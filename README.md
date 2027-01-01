@@ -6,6 +6,8 @@ A 3D-printed egg-protection device developed by Team CS4 from Singapore Polytech
 
 **Status:** Completed competition project, 2021. This repository preserves the design story, native Fusion file, model views and competition photographs.
 
+[My contribution](#my-contribution) · [Why flexure landing legs](#why-flexure-legs)
+
 | The printed device | The Fusion assembly |
 | --- | --- |
 | ![Printed egg-drop device photographed for the original team website](assets/images/website-printed-prototype.png) | ![Fusion model showing the supported enclosure and compliant landing legs](assets/images/cad-landing-gear-view.jpg) |
